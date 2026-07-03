@@ -1,3 +1,0 @@
-Backend Platform Engineer
-
-Design distributed backend systems using Java, Spring Boot, Kafka, Kubernetes, Terraform, PostgreSQL, CI/CD and observability. Experience with system design and stakeholder management is important.

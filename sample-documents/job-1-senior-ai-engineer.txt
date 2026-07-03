@@ -1,3 +1,0 @@
-Senior AI Engineer
-
-Build reliable RAG products with Python, FastAPI, LLMs, embeddings, vector databases, AWS, Docker, testing, observability and strong communication. You will collaborate with product managers and own production services.

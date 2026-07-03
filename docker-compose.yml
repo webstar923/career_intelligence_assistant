@@ -1,7 +1,0 @@
-services:
-  career-intelligence:
-    build: .
-    ports:
-      - "8000:8000"
-    environment:
-      AI_MODE: deterministic
