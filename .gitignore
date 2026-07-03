@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+*.pyc
+.DS_Store
+node_modules/
+dist/
+coverage/
+
+# React / Vite frontend
+frontend/node_modules/
+frontend/dist/
