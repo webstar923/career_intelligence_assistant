@@ -1,0 +1,3 @@
+Senior Full Stack AI Engineer
+
+Built production React and TypeScript interfaces with Python and FastAPI APIs. Delivered RAG workflows using OpenAI APIs, embeddings, PostgreSQL, Docker, AWS and CI/CD. Wrote automated tests and improved observability for customer-facing services. Worked directly with product and engineering stakeholders to ship AI-assisted workflows.

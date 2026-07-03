@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Grounded resume-to-job intelligence." />
+    <title>Career Intelligence Assistant</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Career Intelligence Assistant home">
+        <span class="brand-mark">CI</span>
+        <span>Career Intelligence <small>Assistant</small></span>
+      </a>
+      <span class="header-pill">Grounded analysis · local-first</span>
+    </header>
+
+    <main class="page-shell">
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow">RESUME INTELLIGENCE</p>
+        <h1 id="page-title">Turn applications into a focused preparation plan.</h1>
+        <p class="lede">Upload one resume and up to eight role descriptions. The assistant makes an explainable skill comparison, retrieves supporting evidence, and answers targeted preparation questions.</p>
+      </section>
+
+      <section class="workspace" aria-label="Career analysis workspace">
+        <div class="panel upload-panel" id="upload-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">STEP 01</p>
+              <h2>Choose your documents</h2>
+            </div>
+            <span class="file-formats">TXT · MD · PDF · DOCX</span>
+          </div>
+
+          <form id="analysis-form" novalidate>
+            <div class="document-grid">
+              <label class="drop-zone" id="resume-drop-zone" for="resume-input">
+                <input id="resume-input" type="file" accept=".txt,.md,.pdf,.docx" />
+                <span class="document-icon" aria-hidden="true">↗</span>
+                <strong>Resume</strong>
+                <span>Drop a file or browse</span>
+                <small id="resume-name">No file selected</small>
+              </label>
+
+              <label class="drop-zone" id="jobs-drop-zone" for="jobs-input">
+                <input id="jobs-input" type="file" accept=".txt,.md,.pdf,.docx" multiple />
+                <span class="document-icon" aria-hidden="true">＋</span>
+                <strong>Job postings</strong>
+                <span>One or more files, up to eight</span>
+                <small id="jobs-name">No files selected</small>
+              </label>
+            </div>
+
+            <div class="notice">
+              <span aria-hidden="true">◌</span>
+              <p>Documents are used for this browser session only. Results are evidence-led and the fit score is a skill-coverage signal, not a hiring prediction.</p>
+            </div>
+
+            <div class="actions-row">
+              <button id="sample-button" class="button-secondary" type="button">Use sample documents</button>
+              <button id="analyze-button" class="button-primary" type="submit"><span>Analyse roles</span><span aria-hidden="true">→</span></button>
+            </div>
+          </form>
+          <p id="form-error" class="form-error" role="alert" hidden></p>
+        </div>
+
+        <section id="results" class="results" hidden aria-live="polite">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">STEP 02</p>
+              <h2>Role fit at a glance</h2>
+            </div>
+            <p id="role-count" class="muted"></p>
+          </div>
+          <div id="fit-grid" class="fit-grid"></div>
+
+          <div class="chat-layout">
+            <section class="panel selected-role-panel">
+              <p class="eyebrow">SELECTED ROLE</p>
+              <h3 id="selected-role-title">Choose a role</h3>
+              <div id="selected-role-details"></div>
+            </section>
+
+            <section class="panel chat-panel" aria-labelledby="ask-title">
+              <div class="panel-heading compact">
+                <div>
+                  <p class="eyebrow">STEP 03</p>
+                  <h2 id="ask-title">Ask about your fit</h2>
+                </div>
+                <span class="confidence-label">Citations included</span>
+              </div>
+              <div class="prompt-list" aria-label="Suggested questions">
+                <button data-prompt="What skills am I missing for this role?">What skills am I missing?</button>
+                <button data-prompt="How does my experience align with this role?">How does my experience align?</button>
+                <button data-prompt="How should I prepare for the interview?">How should I prepare?</button>
+              </div>
+              <form id="question-form">
+                <label class="sr-only" for="question-input">Question</label>
+                <textarea id="question-input" rows="3" placeholder="Ask a focused question about the selected role…"></textarea>
+                <button id="ask-button" class="button-primary" type="submit">Ask assistant <span aria-hidden="true">→</span></button>
+              </form>
+              <div id="answer-card" class="answer-card" hidden></div>
+            </section>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer>Career Intelligence Assistant · Prototype with deterministic retrieval and evidence-led answers</footer>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
